@@ -212,11 +212,12 @@
                 popup.style.backgroundColor = "rgba(231, 76, 60, 0.95)";
                 popup.innerHTML = "❌ NÃO FOI DESTA VEZ...<br><span style='font-size:14px; font-weight:normal;'>Dica: Conte as esferas azuis (N) primeiro. Deixe a mesma quantidade nos reagentes e produtos!</span>";
                 popup.style.transform = "translate(-50%, -50%) scale(1)";
-                setTimeout(() => {
-                    popup.style.transform = "translate(-50%, -50%) scale(0.5)";
-                    popup.style.display = 'none';
-                }, 4000);
+               
             }
+            setTimeout(() => {
+                popup.style.transform = "translate(-50%, -50%) scale(0.5)";
+                popup.style.display = 'none';
+            }, 3000);
         }
 
         window.onload = renderizarMoleculas;
